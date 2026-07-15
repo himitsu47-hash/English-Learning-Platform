@@ -1,0 +1,11 @@
+{
+  "name": "english-mastery",
+  "version": "1.0.0",
+  "description": "AI-powered 8-week English learning app",
+  "scripts": {
+    "start": "npx -y serve .",
+    "dev": "npx -y serve ."
+  },
+  "keywords": ["english", "learning", "ai", "education"],
+  "license": "MIT"
+}
